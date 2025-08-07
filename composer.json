@@ -1,0 +1,21 @@
+{
+  "name": "rede/portal-empregado",
+  "short_name": "Portal REDE",
+  "description": "Sistema de gestão e relatórios da REDE Locação de Mão de Obra",
+  "start_url": "/index.php",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#008ecf",
+  "icons": [
+    {
+      "src": "/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
